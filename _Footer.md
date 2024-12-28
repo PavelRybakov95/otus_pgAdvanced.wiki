@@ -5,10 +5,12 @@
 ![izolationlavel](https://github.com/user-attachments/assets/89850a13-a517-403c-926d-4eb17190689b)
 ![pg1](https://github.com/user-attachments/assets/1c0c954c-a1c6-4f5a-97c2-8cc16e759131)
 ![pg2](https://github.com/user-attachments/assets/b5904b08-5074-4198-bf09-55f1834401d7)
+
 ![Подключение внутри виртуалки](https://github.com/user-attachments/assets/28b71869-b740-499c-8da8-1cd8c7898129)
 ![Подключение с личного ПК через бобрика](https://github.com/user-attachments/assets/af21f07e-0a33-43dd-b127-55b9d2d6c750)
 ![подключились к контейнеру](https://github.com/user-attachments/assets/79facc55-7da3-4b94-93ba-28760d68c506)
 ![Подключились к постгресу](https://github.com/user-attachments/assets/2a5c15a0-9dcd-4532-97a7-4d08a3cfe653)
-![подключились](https://github.com/user-attachments/assets/a8fece14-db72-4628-ab1e-3a57d1c68208)
 ![создаем ВМ1](https://github.com/user-attachments/assets/097df89c-e9fe-4a21-b76e-3881c65736e3)
 ![создаем ВМ2](https://github.com/user-attachments/assets/2856bc0a-8111-46f4-ac9e-b0222cabfcb3)
+![pg_hba](https://github.com/user-attachments/assets/397241c6-d4d5-4315-a7e8-69b6df8fc7ae)
+[Установка docker.txt](https://github.com/user-attachments/files/18266325/docker.txt)
