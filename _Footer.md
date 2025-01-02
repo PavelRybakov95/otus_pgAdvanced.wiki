@@ -23,3 +23,4 @@
 ![создание кластера1](https://github.com/user-attachments/assets/de58adfb-f344-4f1f-8fda-d5c8ffd6cd6a)
 ![создание кластера2](https://github.com/user-attachments/assets/cae4ab0d-d886-4ee9-9777-205939c5329e)
 ![создание подключения к постгресу](https://github.com/user-attachments/assets/714afbef-f4ed-4d71-ba91-bc94900d114c)
+![добавили строчку](https://github.com/user-attachments/assets/a4aedc4d-f906-42c0-b050-86a309540ada)
