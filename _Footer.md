@@ -1,3 +1,4 @@
+1
 ![СозданиеВМ2](https://github.com/user-attachments/assets/b5c2c635-78e1-4c20-bddb-36a201a8cc0d)
 ![ВМ1](https://github.com/user-attachments/assets/8482ac4e-e859-4e3d-a412-9596e8591834)
 ![СозданиеВМ1](https://github.com/user-attachments/assets/b8ec91df-44bc-4f23-a3fb-d6d7c5177871)
@@ -5,7 +6,7 @@
 ![izolationlavel](https://github.com/user-attachments/assets/89850a13-a517-403c-926d-4eb17190689b)
 ![pg1](https://github.com/user-attachments/assets/1c0c954c-a1c6-4f5a-97c2-8cc16e759131)
 ![pg2](https://github.com/user-attachments/assets/b5904b08-5074-4198-bf09-55f1834401d7)
-
+2
 ![Подключение внутри виртуалки](https://github.com/user-attachments/assets/28b71869-b740-499c-8da8-1cd8c7898129)
 ![Подключение с личного ПК через бобрика](https://github.com/user-attachments/assets/af21f07e-0a33-43dd-b127-55b9d2d6c750)
 ![подключились к контейнеру](https://github.com/user-attachments/assets/79facc55-7da3-4b94-93ba-28760d68c506)
@@ -14,3 +15,11 @@
 ![создаем ВМ2](https://github.com/user-attachments/assets/2856bc0a-8111-46f4-ac9e-b0222cabfcb3)
 ![pg_hba](https://github.com/user-attachments/assets/397241c6-d4d5-4315-a7e8-69b6df8fc7ae)
 [Установка docker.txt](https://github.com/user-attachments/files/18266325/docker.txt)
+3
+
+![добавление возможности всех подключений](https://github.com/user-attachments/assets/271aba2a-c5c5-4d03-914d-0dc3be592e10)
+![подключились из hub](https://github.com/user-attachments/assets/77a77691-1546-4a3f-956b-007fc44b78f0)
+![подключились с личного ПК через Бобра](https://github.com/user-attachments/assets/88dd1d0b-a3c2-4edd-b7b0-12392679dca7)
+![создание кластера1](https://github.com/user-attachments/assets/de58adfb-f344-4f1f-8fda-d5c8ffd6cd6a)
+![создание кластера2](https://github.com/user-attachments/assets/cae4ab0d-d886-4ee9-9777-205939c5329e)
+![создание подключения к постгресу](https://github.com/user-attachments/assets/714afbef-f4ed-4d71-ba91-bc94900d114c)
