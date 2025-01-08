@@ -37,3 +37,7 @@
 ![проверка доступности кластера](https://github.com/user-attachments/assets/1a2c1710-d953-4895-afc8-9b70d56e74f2)
 https://support.ncomputing.com/portal/en/kb/articles/how-to-partition-and-format-storage-devices-in-linux
 
+![Сделали полный бекап](https://github.com/user-attachments/assets/c527905c-1725-4a16-b4d1-2b0b72f49314)
+![Успешное восстановление кластера на main2](https://github.com/user-attachments/assets/0f40f786-1561-4007-9dc4-f249865458b2)
+![инициализируем оба кластера в папку с бекапом](https://github.com/user-attachments/assets/1551d1a4-8532-43d8-bdf3-7a1e923e7bb4)
+![Сделали инрементальный бекап](https://github.com/user-attachments/assets/ea120ead-337f-46b7-b3f5-7849fe57259c)
