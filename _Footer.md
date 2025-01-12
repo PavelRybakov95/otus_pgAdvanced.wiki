@@ -41,3 +41,22 @@ https://support.ncomputing.com/portal/en/kb/articles/how-to-partition-and-format
 ![Успешное восстановление кластера на main2](https://github.com/user-attachments/assets/0f40f786-1561-4007-9dc4-f249865458b2)
 ![инициализируем оба кластера в папку с бекапом](https://github.com/user-attachments/assets/1551d1a4-8532-43d8-bdf3-7a1e923e7bb4)
 ![Сделали инрементальный бекап](https://github.com/user-attachments/assets/ea120ead-337f-46b7-b3f5-7849fe57259c)
+
+
+patroni
+![статус после переезда](https://github.com/user-attachments/assets/337b9ccb-969d-439c-b52a-990ebc6b1ecd)
+
+![кластер патрони](https://github.com/user-attachments/assets/af1b302d-f62c-47ea-a363-768d69fe3d1b)
+![на ноде 2 видим переезд](https://github.com/user-attachments/assets/b33b57df-059d-4265-8c20-aca16a963234)
+![остановили патрони на 1 ноде](https://github.com/user-attachments/assets/2625bb54-8be7-4729-a444-3f794f73a020)
+[новый 5.txt](https://github.com/user-attachments/files/18390801/5.txt)
+![настройка бекапов не удалась](https://github.com/user-attachments/assets/d762ec5b-6fa4-4cde-880d-8c82ca261529)
+![вывод данных со вторичной реплики](https://github.com/user-attachments/assets/2baddab0-cd41-4f2b-ad09-b46644445cd0)
+![проверка репликации](https://github.com/user-attachments/assets/83ea77dc-6435-4b76-bd19-03ff8b7d0323)
+![вернули к жизни первую ноду](https://github.com/user-attachments/assets/dbcf6f67-d93a-422d-9e01-d1048f544e38)
+![создание вм2](https://github.com/user-attachments/assets/dbeae7bd-6129-4492-b10b-8adfa43f3dfd)
+![создание ВМ1](https://github.com/user-attachments/assets/aabee51a-0ff2-4f13-a237-f03a6a811f5c)
+![редактируем подсеть](https://github.com/user-attachments/assets/ebb91429-54d9-4d04-adf2-a31cf37def61)
+![создаем сеть](https://github.com/user-attachments/assets/c2964f0c-b410-4f59-9605-72e6b8643922)
+![на всех машинах в hosts прописываем ip](https://github.com/user-attachments/assets/5fb743bb-b7cf-4c5a-819c-71557ae15402)
+![члены etcd ](https://github.com/user-attachments/assets/c8abaf4b-7d4f-4bbd-b699-22643c3314a0)
