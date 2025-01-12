@@ -49,7 +49,8 @@ patroni
 ![кластер патрони](https://github.com/user-attachments/assets/af1b302d-f62c-47ea-a363-768d69fe3d1b)
 ![на ноде 2 видим переезд](https://github.com/user-attachments/assets/b33b57df-059d-4265-8c20-aca16a963234)
 ![остановили патрони на 1 ноде](https://github.com/user-attachments/assets/2625bb54-8be7-4729-a444-3f794f73a020)
-[новый 5.txt](https://github.com/user-attachments/files/18390801/5.txt)
+[новый 5.txt](https://github.com/user-attachments/files/18391038/5.txt)
+
 ![настройка бекапов не удалась](https://github.com/user-attachments/assets/d762ec5b-6fa4-4cde-880d-8c82ca261529)
 ![вывод данных со вторичной реплики](https://github.com/user-attachments/assets/2baddab0-cd41-4f2b-ad09-b46644445cd0)
 ![проверка репликации](https://github.com/user-attachments/assets/83ea77dc-6435-4b76-bd19-03ff8b7d0323)
