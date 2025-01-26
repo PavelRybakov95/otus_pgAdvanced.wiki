@@ -71,3 +71,4 @@ patroni
 ![Удаленное подключение2](https://github.com/user-attachments/assets/3762648e-fc3a-4bed-a39a-7846dedd57eb)
 ![успешное подключние из бобра](https://github.com/user-attachments/assets/d97296a1-116e-4585-ad92-9242e107f171)
 ![параметры](https://github.com/user-attachments/assets/e5149c5c-6a7f-49df-98c4-7c8736534e1d)
+![параметры машины](https://github.com/user-attachments/assets/8f56d761-cb27-4fbb-b94a-4f57cc4d0688)
