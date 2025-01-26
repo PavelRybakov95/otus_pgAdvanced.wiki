@@ -61,3 +61,13 @@ patroni
 ![создаем сеть](https://github.com/user-attachments/assets/c2964f0c-b410-4f59-9605-72e6b8643922)
 ![на всех машинах в hosts прописываем ip](https://github.com/user-attachments/assets/5fb743bb-b7cf-4c5a-819c-71557ae15402)
 ![члены etcd ](https://github.com/user-attachments/assets/c8abaf4b-7d4f-4bbd-b699-22643c3314a0)
+
+
+![Подготовили базу postgres для pg_bench](https://github.com/user-attachments/assets/4dd5468e-05d8-4315-913f-282fea6afccf)
+![Скачали, установили ПГ](https://github.com/user-attachments/assets/44d7ed9c-3660-45bb-9f27-528c35ed4298)
+![создали](https://github.com/user-attachments/assets/56229186-0bee-4b58-b082-4409ee984440)
+![таблица результатов](https://github.com/user-attachments/assets/f8f6743a-4e23-494f-b374-6537360f26d3)
+![Удаленное подключение1](https://github.com/user-attachments/assets/bfad1b16-f670-42dd-8b2b-7669e19bbb12)
+![Удаленное подключение2](https://github.com/user-attachments/assets/3762648e-fc3a-4bed-a39a-7846dedd57eb)
+![успешное подключние из бобра](https://github.com/user-attachments/assets/d97296a1-116e-4585-ad92-9242e107f171)
+![параметры](https://github.com/user-attachments/assets/e5149c5c-6a7f-49df-98c4-7c8736534e1d)
