@@ -78,3 +78,12 @@ VK
 ![Подключились](https://github.com/user-attachments/assets/27663533-d3c4-441b-97ed-a490776d441a)
 ![подключилисьpg](https://github.com/user-attachments/assets/407aedc1-2e65-4ba0-b686-cac3dd8e330a)
 ![установили postgres](https://github.com/user-attachments/assets/35cd21f6-794c-48d2-b4b8-c9aeed11289f)
+
+Проект
+[patroni yml + настройки PG.txt](https://github.com/user-attachments/files/19315659/patroni.yml.%2B.PG.txt)
+[haproxy.txt](https://github.com/user-attachments/files/19315660/haproxy.txt)
+[patroni yml + настройки PG3.txt](https://github.com/user-attachments/files/19315661/patroni.yml.%2B.PG3.txt)
+[patroni yml + настройки PG2.txt](https://github.com/user-attachments/files/19315662/patroni.yml.%2B.PG2.txt)
+[Защита Рыбаков.pptx](https://github.com/user-attachments/files/19324232/default.pptx)
+[etcd.txt](https://github.com/user-attachments/files/19324946/etcd.txt)
+
