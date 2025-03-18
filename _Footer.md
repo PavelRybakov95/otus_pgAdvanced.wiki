@@ -86,4 +86,5 @@ VK
 [patroni yml + настройки PG2.txt](https://github.com/user-attachments/files/19315662/patroni.yml.%2B.PG2.txt)
 [Защита Рыбаков.pptx](https://github.com/user-attachments/files/19324232/default.pptx)
 [etcd.txt](https://github.com/user-attachments/files/19324946/etcd.txt)
+[Спиок команд для установки pg+patroni.txt](https://github.com/user-attachments/files/19324985/pg%2Bpatroni.txt)
 
